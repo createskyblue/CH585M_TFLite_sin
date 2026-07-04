@@ -1,0 +1,18 @@
+# Build outputs
+obj/
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+*.d
+
+# IDE
+.settings/
+.metadata/
+
+# OS
+.DS_Store
+Thumbs.db
