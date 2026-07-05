@@ -2,6 +2,12 @@
 
 TensorFlow Lite Micro 移植到 WCH CH585M 跑 sin 函数拟合 demo。
 
+想象一下：一个几块钱的 MCU，不需要网络、不需要 Linux、不需要 MPU，就能本地运行神经网络——关键词唤醒、手势识别、振动异常检测、传感器数据拟合。设备端推理意味着**零延迟、离线可用、数据不出设备、功耗低到可以用电池跑几年**。
+
+这就是 TensorFlow Lite Micro（TFLM）要做的事。它是 TensorFlow Lite 的微控制器分支，目标是在只有几十 KB RAM、几百 KB Flash 的芯片上跑 AI 推理。它把底层依赖压缩到了极致：无操作系统、无动态内存、无文件系统，纯静态 arena 分配。
+
+WCH CH585M 是一颗只要几块钱的 RISC-V 芯片——448KB Flash、128KB RAM，带 BLE。如果能在它上面跑 TFLM，就意味着一大批低成本 RISC-V 设备都有了边缘 AI 的可能性。
+
 ## 相关文章
 
 - [边缘AI 在 WCH CH585M 上移植 TFLite Micro](https://createskyblue.github.io/posts/ch585m-tflite-micro-sin-demo) — 详细移植过程、文件清单、IDE 配置
