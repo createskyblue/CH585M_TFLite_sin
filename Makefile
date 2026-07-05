@@ -14,7 +14,7 @@ CFLAGS   = $(ARCH_FLAGS) $(OPT_FLAGS) -g -std=gnu11 -DDEBUG=0
 
 INCLUDES = -I. -IStdPeriphDriver/inc -IRVMSIS -Ithird_party -Ithird_party/gemmlowp
 
-LDFLAGS  = -Wl,--gc-sections -T Ld/Link.ld -nostartfiles -LStdPeriphDriver -lISP585 -lm -lc -lgcc -lstdc++
+LDFLAGS  = -Wl,--gc-sections -T Ld/Link.ld -nostartfiles -LStdPeriphDriver -lISP585 -lm -lc -lgcc -lstdc++ -u _printf_float
 
 TFLM_SRCS = tensorflow/lite/micro/micro_interpreter.cc \
             tensorflow/lite/micro/micro_interpreter_graph.cc \

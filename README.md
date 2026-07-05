@@ -2,6 +2,11 @@
 
 TensorFlow Lite Micro 移植到 WCH CH585M 跑 sin 函数拟合 demo。
 
+## 相关文章
+
+- [边缘AI 在 WCH CH585M 上移植 TFLite Micro](https://createskyblue.github.io/posts/ch585m-tflite-micro-sin-demo) — 详细移植过程、文件清单、IDE 配置
+- [ESP32-S3 上使用 ESP-NN 加速 TFLite Micro sin 推理](https://createskyblue.github.io/posts/esp32s3-esp-nn-sin-demo) — sin 模型的训练过程
+
 ## 硬件
 
 | 项目 | 说明 |
